@@ -36,7 +36,19 @@ Instale tudo que está no arquivo "requirements.txt"
 
 ![](https://github.com/mgirlene/Desapeguei/blob/master/Documentos/Diagramas/requirements.PNG?raw=true)
 
-E execute o programa:
+Antes de executar o programa, criei um banco de dados no postgree com as seguintes informações:
+
+![](https://github.com/mgirlene/Desapeguei/blob/master/Documentos/Diagramas/db.PNG?raw=true)
+
+# Execute o makemigrations:
+
+![](https://github.com/mgirlene/Desapeguei/blob/master/Documentos/Diagramas/make.PNG?raw=true)
+
+# O migrate:
+
+![](https://github.com/mgirlene/Desapeguei/blob/master/Documentos/Diagramas/migrate.PNG?raw=true)
+
+Agora execute o programa:
 
 ![](https://github.com/mgirlene/Desapeguei/blob/master/Documentos/Diagramas/runserver.PNG?raw=true)
 
