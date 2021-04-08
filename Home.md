@@ -1,6 +1,6 @@
 ## Descrição do Sistema - Desapeguei
 
-O sistema visa facilitar a compra de passagens aéreas. Nele, o cliente poderá pesquisar de forma rápida e prática voos disponíveis para as datas e locais especificados por ele e a compra da passagem ocorrerá totalmente online.
+O sistema visa facilitar a compra e venda de produtos novos ou usados anunciados por pessoas comuns. Nele o usuário será capaz de anunciar um produto para venda e comprar produtos de outros usuários.
 
 ### Autores
 
