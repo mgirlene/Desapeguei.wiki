@@ -14,7 +14,7 @@ O sistema visa facilitar a compra e venda de produtos novos ou usados anunciados
 
 ### Arquitetura do Sistema
 
-![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/arquitetura_software.png)
+![](https://github.com/mgirlene/Desapeguei/blob/master/Documentos/arquitetura.png?raw=true)
 
 ### Casos de Uso
 
