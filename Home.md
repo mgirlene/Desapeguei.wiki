@@ -18,8 +18,8 @@ O sistema visa facilitar a compra e venda de produtos novos ou usados anunciados
 
 ### Casos de Uso
 
-![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Diagramas/casoUsoAtualizado.png)
+![](https://github.com/mgirlene/Desapeguei/blob/master/Documentos/Diagramas/desapeguei_caso_uso.png?raw=true)
 
 ### Modelo Lógico
 
-![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Diagramas/modeloLogico.png)
+![](https://github.com/mgirlene/Desapeguei/blob/master/Documentos/Diagramas/logico.PNG?raw=true)
