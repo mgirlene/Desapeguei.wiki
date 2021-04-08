@@ -23,22 +23,23 @@ Logo em seguida, é preciso abrir o Pycharm e clicar no botão selecionado na im
 
 ![](https://github.com/mgirlene/Desapeguei/blob/master/Documentos/Diagramas/p1.PNG?raw=true)
 
-Em seguida, é necessário digitar a url que que foi copiada e clicar em clone :
+Depois digite a url que que foi copiada e clique no botão clone :
 
 ![](https://github.com/mgirlene/Desapeguei/blob/master/Documentos/Diagramas/p2.PNG?raw=true)
 
 Por fim, crie um ambiente virtual e ative em sua máquina:
 
-![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/pagina_web.PNG)
+![](https://github.com/mgirlene/Desapeguei/blob/master/Documentos/Diagramas/venv.PNG?raw=true)
+![](https://github.com/mgirlene/Desapeguei/blob/master/Documentos/Diagramas/activate.PNG?raw=true)
 
 Instale tudo que está no arquivo "requirements.txt"
 
-![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/pagina_web.PNG)
+![](https://github.com/mgirlene/Desapeguei/blob/master/Documentos/Diagramas/requirements.PNG?raw=true)
 
 E execute o programa:
 
-![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/pagina_web.PNG)
+![](https://github.com/mgirlene/Desapeguei/blob/master/Documentos/Diagramas/runserver.PNG?raw=true)
 
-Pronto, já pode usar o sistema:
+Abra o link gerado e prontinho já pode usar o sistema:
 
-![](https://github.com/neudopb/Sistema-Aereo-Web/blob/master/Documentacao/Imagens/pagina_web.PNG)
+![](https://github.com/mgirlene/Desapeguei/blob/master/Documentos/Diagramas/index.PNG?raw=true)
