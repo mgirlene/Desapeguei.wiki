@@ -2,22 +2,16 @@
 
 Para utilizar o sistema, certifique-se de ter instalado as seguintes aplicações nas versões destacadas ou superiores:
 
-* **Java:** 8.0
-  * [Download Java](https://www.java.com/pt-BR/download/ie_manual.jsp?locale=pt_BR)
-* **Spring Too Suite:** 4.5.1
-  * [Download Spring](https://spring.io/tools)
+* **Python:** 3.9
+  * [Download Python](https://www.python.org/downloads/release/python-390/)
+* **Django:** 3.1.7
+  * [Download Django](https://www.djangoproject.com/download/)
 * **PostgreSQL:** 10
   * [Download PostgreSQL](https://www.postgresql.org/download/)
 * **PgAdmin:** 4
   * [Download PgAdmin](https://www.pgadmin.org/download/pgadmin-4-windows/)
 * **GitHub:** 2.23.0
   * [Download GitHub](https://git-scm.com/downloads)
-* **Postman:** 7.36.1
-  * [Download Postman](https://www.postman.com/downloads/) 
-
-## API
-
-Este sistema utiliza a API cuja a descrição está em [API Sistema Aereo](https://github.com/neudopb/Sistema-Aereo-Web/wiki/Descri%C3%A7%C3%A3o-dos-Servi%C3%A7os:-API-Sistema-A%C3%A9reo).
 
 ## Baixando o Projeto
 
